@@ -1,0 +1,6 @@
+{
+  "name": "sw-factory",
+  "version": "0.1.0",
+  "description": "A software factory: product discovery (brief, design variants, handoff with a holdout set of scenarios), then a build loop where a builder agent builds slices, a gate checks them and a scorer judges them against the holdout. Includes a live monitor and a hook that keeps the builder out of the holdout.",
+  "author": { "name": "baleboy" }
+}

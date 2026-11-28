@@ -1,0 +1,37 @@
+{
+  "name": "Pizza planner",
+  "stack": "ios",
+  "paths": {
+    "product": "PizzaPlanner",
+    "inputs": "PizzaPlanner/inputs",
+    "handoff": "discovery/pizza-planner/handoff",
+    "scenarios": "discovery/pizza-planner/handoff/scenarios",
+    "factory": "factory"
+  },
+  "holdout": [
+    "discovery/pizza-planner/handoff/scenarios",
+    "factory/scorer",
+    "factory/runs"
+  ],
+  "judges_may_read": [
+    "PizzaPlanner/INTERFACE.md",
+    "PizzaPlanner/inputs"
+  ],
+  "max_attempts_per_slice": 3,
+  "models": {
+    "builder": "fable",
+    "scorer": "sonnet",
+    "ux-reviewer": "opus",
+    "usability-reviewer": "sonnet"
+  },
+  "monitor": { "port": 8765 },
+  "ios": {
+    "project": "PizzaPlanner/PizzaPlanner.xcodeproj",
+    "scheme": "PizzaPlanner",
+    "unit_tests": "PizzaPlannerTests",
+    "bundle_id": "com.baleware.PizzaPlanner",
+    "bundle_id_prefix": "com.baleware",
+    "deployment_target": "17.0",
+    "simulators": ["iPhone 17 Pro", "iPhone SE (3rd generation)"]
+  }
+}

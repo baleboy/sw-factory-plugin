@@ -1,0 +1,37 @@
+{
+  "name": "My app",
+  "stack": "ios",
+  "paths": {
+    "product": "MyApp",
+    "inputs": "MyApp/inputs",
+    "handoff": "discovery/my-app/handoff",
+    "scenarios": "discovery/my-app/handoff/scenarios",
+    "factory": "factory"
+  },
+  "holdout": [
+    "discovery/my-app/handoff/scenarios",
+    "factory/scorer",
+    "factory/runs"
+  ],
+  "judges_may_read": [
+    "MyApp/INTERFACE.md",
+    "MyApp/inputs"
+  ],
+  "max_attempts_per_slice": 3,
+  "models": {
+    "builder": "fable",
+    "scorer": "sonnet",
+    "ux-reviewer": "opus",
+    "usability-reviewer": "sonnet"
+  },
+  "monitor": { "port": 8765 },
+  "ios": {
+    "project": "MyApp/MyApp.xcodeproj",
+    "scheme": "MyApp",
+    "unit_tests": "MyAppTests",
+    "bundle_id": "com.example.MyApp",
+    "bundle_id_prefix": "com.example",
+    "deployment_target": "17.0",
+    "simulators": ["iPhone 17 Pro", "iPhone SE (3rd generation)"]
+  }
+}

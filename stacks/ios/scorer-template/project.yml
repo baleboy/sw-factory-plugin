@@ -1,0 +1,25 @@
+name: Scorer
+options:
+  bundleIdPrefix: {{BUNDLE_ID_PREFIX}}
+  deploymentTarget:
+    iOS: "{{DEPLOYMENT_TARGET}}"
+targets:
+  ScorerUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - Tests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: {{BUNDLE_ID_PREFIX}}.ScorerUITests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+schemes:
+  Scorer:
+    build:
+      targets:
+        ScorerUITests: [test]
+    test:
+      targets:
+        - ScorerUITests
